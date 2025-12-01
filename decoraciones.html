@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decoraciones - Bodas Perfectas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">💍 Bodas Perfectas</a></h1>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="actividades.html">Actividades</a></li>
+                    <li><a href="decoraciones.html" class="active">Decoraciones</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li>
+                        <button class="cart-icon" onclick="toggleCarrito()">
+                            🛒
+                            <span id="cartCount" class="cart-count">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Catálogo de Decoraciones</h1>
+            <p>Transforma tu espacio con nuestras elegantes decoraciones</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchDecoraciones" placeholder="Buscar decoraciones (ej: flores, centros de mesa...)">
+                <button onclick="buscarDecoraciones()">🔍 Buscar</button>
+            </div>
+            <div class="filters">
+                <button class="filter-btn active" onclick="filtrarDecoraciones('todas')">Todas</button>
+                <button class="filter-btn" onclick="filtrarDecoraciones('flores')">Flores</button>
+                <button class="filter-btn" onclick="filtrarDecoraciones('mesas')">Mesas</button>
+                <button class="filter-btn" onclick="filtrarDecoraciones('iluminacion')">Iluminación</button>
+                <button class="filter-btn" onclick="filtrarDecoraciones('telas')">Telas</button>
+                <button class="filter-btn" onclick="filtrarDecoraciones('señaletica')">Señalética</button>
+                <button class="filter-btn" onclick="filtrarDecoraciones('globos')">Globos</button>
+            </div>
+            <div id="decoracionesGrid" class="grid"></div>
+        </div>
+    </section>
+
+    <div id="carritoModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🛒 Mi Carrito</h2>
+                <button class="close-btn" onclick="toggleCarrito()">&times;</button>
+            </div>
+            <div id="carritoItems" class="carrito-items"></div>
+            <div class="carrito-footer">
+                <div class="carrito-total">
+                    <strong>Total:</strong>
+                    <span id="carritoTotal">$0</span>
+                </div>
+                <button class="checkout-btn" onclick="finalizarCompra()">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="detalleModal" class="modal">
+        <div class="modal-content modal-detalle">
+            <div class="modal-header">
+                <h2 id="detalleNombre"></h2>
+                <button class="close-btn" onclick="cerrarDetalle()">&times;</button>
+            </div>
+            <div class="detalle-body">
+                <div class="detalle-imagen">
+                    <img id="detalleImagen" src="" alt="">
+                </div>
+                <div class="detalle-info">
+                    <span class="detalle-categoria" id="detalleCategoria"></span>
+                    <p class="detalle-descripcion" id="detalleDescripcion"></p>
+                    <div class="detalle-caracteristicas" id="detalleCaracteristicas"></div>
+                    <div class="detalle-precio" id="detallePrecio"></div>
+                    <div class="detalle-fecha" id="detalleFecha" style="display:none;">
+                        <label for="fechaServicio">Fecha del Servicio *</label>
+                        <input type="date" id="fechaServicio" required>
+                    </div>
+                    <button class="card-button" onclick="agregarDesdeDetalle()">Agregar al Carrito</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Bodas Perfectas. Hacemos realidad tus sueños.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/573001234567?text=Hola,%20me%20interesa%20información%20sobre%20decoraciones%20para%20bodas" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" fill="white" width="28" height="28">
+            <path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-4.713 1.262 1.262-4.669-0.292-0.508c-1.207-2.100-1.847-4.507-1.847-6.924 0-7.435 6.050-13.485 13.485-13.485s13.485 6.050 13.485 13.485c0 7.435-6.050 13.485-13.485 13.485zM21.960 18.735c-0.353-0.177-2.085-1.030-2.408-1.147-0.323-0.118-0.558-0.177-0.793 0.177s-0.912 1.147-1.117 1.383c-0.205 0.235-0.41 0.265-0.763 0.088s-1.487-0.548-2.833-1.748c-1.048-0.935-1.755-2.090-1.960-2.443s-0.022-0.543 0.155-0.718c0.159-0.159 0.353-0.41 0.530-0.615s0.235-0.353 0.353-0.588c0.118-0.235 0.059-0.44-0.029-0.615s-0.793-1.913-1.088-2.618c-0.287-0.687-0.578-0.593-0.793-0.605-0.205-0.010-0.44-0.012-0.675-0.012s-0.615 0.088-0.937 0.44c-0.323 0.353-1.235 1.207-1.235 2.943s1.265 3.413 1.440 3.648c0.177 0.235 2.468 3.769 5.982 5.285 0.836 0.36 1.489 0.575 1.998 0.736 0.84 0.267 1.604 0.229 2.208 0.139 0.674-0.101 2.085-0.852 2.378-1.675s0.293-1.528 0.205-1.675c-0.088-0.147-0.323-0.235-0.675-0.41z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            renderizarDecoraciones(decoraciones);
+            actualizarCarrito();
+            document.getElementById('searchDecoraciones').addEventListener('input', buscarDecoraciones);
+        });
+    </script>
+</body>
+</html>

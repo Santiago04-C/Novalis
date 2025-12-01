@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Bodas Perfectas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo"><a href="index.html" style="color: inherit; text-decoration: none;">💍 Bodas Perfectas</a></h1>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="actividades.html">Actividades</a></li>
+                    <li><a href="decoraciones.html">Decoraciones</a></li>
+                    <li><a href="galeria.html" class="active">Galería</a></li>
+                    <li><a href="nosotros.html">Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li>
+                        <button class="cart-icon" onclick="toggleCarrito()">
+                            🛒
+                            <span id="cartCount" class="cart-count">0</span>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Bodas Reales</h1>
+            <p>Momentos inolvidables que hemos ayudado a crear</p>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80" alt="Boda elegante">
+                    <div class="gallery-overlay">
+                        <h3>Boda María & Carlos</h3>
+                        <p>Jardín Botánico • 150 invitados</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&q=80" alt="Decoración de boda">
+                    <div class="gallery-overlay">
+                        <h3>Boda Ana & Luis</h3>
+                        <p>Hacienda Colonial • 200 invitados</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80" alt="Ceremonia de boda">
+                    <div class="gallery-overlay">
+                        <h3>Boda Sofia & Diego</h3>
+                        <p>Playa Privada • 100 invitados</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800&q=80" alt="Recepción de boda">
+                    <div class="gallery-overlay">
+                        <h3>Boda Laura & Miguel</h3>
+                        <p>Salón de Eventos • 250 invitados</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Lo Que Dicen Nuestros Novios</h2>
+            <p class="section-subtitle">Más de 500 bodas realizadas con éxito</p>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Bodas Perfectas hizo realidad nuestro sueño. Desde la decoración hasta la música, todo fue impecable. El equipo fue profesional y atento a cada detalle. ¡Altamente recomendados!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="María" class="testimonial-photo">
+                        <div class="testimonial-info">
+                            <h4>María & Carlos</h4>
+                            <p>Boda en Jardín Botánico • Junio 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Increíble servicio de principio a fin. Nos ayudaron a coordinar todo y el día de nuestra boda fue perfecto. La banda en vivo que recomendaron fue espectacular. ¡Gracias por todo!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Ana" class="testimonial-photo">
+                        <div class="testimonial-info">
+                            <h4>Ana & Luis</h4>
+                            <p>Boda en Hacienda Colonial • Agosto 2024</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Profesionales de primer nivel. La decoración floral superó nuestras expectativas y el fotógrafo capturó momentos mágicos. Definitivamente la mejor decisión para nuestra boda."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Sofia" class="testimonial-photo">
+                        <div class="testimonial-info">
+                            <h4>Sofia & Diego</h4>
+                            <p>Boda en Playa Privada • Septiembre 2024</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Bodas Perfectas. Hacemos realidad tus sueños.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/573001234567?text=Hola,%20me%20interesa%20información%20sobre%20sus%20servicios%20para%20bodas" 
+       class="whatsapp-float" 
+       target="_blank"
+       aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" fill="white" width="28" height="28">
+            <path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-4.713 1.262 1.262-4.669-0.292-0.508c-1.207-2.100-1.847-4.507-1.847-6.924 0-7.435 6.050-13.485 13.485-13.485s13.485 6.050 13.485 13.485c0 7.435-6.050 13.485-13.485 13.485zM21.960 18.735c-0.353-0.177-2.085-1.030-2.408-1.147-0.323-0.118-0.558-0.177-0.793 0.177s-0.912 1.147-1.117 1.383c-0.205 0.235-0.41 0.265-0.763 0.088s-1.487-0.548-2.833-1.748c-1.048-0.935-1.755-2.090-1.960-2.443s-0.022-0.543 0.155-0.718c0.159-0.159 0.353-0.41 0.530-0.615s0.235-0.353 0.353-0.588c0.118-0.235 0.059-0.44-0.029-0.615s-0.793-1.913-1.088-2.618c-0.287-0.687-0.578-0.593-0.793-0.605-0.205-0.010-0.44-0.012-0.675-0.012s-0.615 0.088-0.937 0.44c-0.323 0.353-1.235 1.207-1.235 2.943s1.265 3.413 1.440 3.648c0.177 0.235 2.468 3.769 5.982 5.285 0.836 0.36 1.489 0.575 1.998 0.736 0.84 0.267 1.604 0.229 2.208 0.139 0.674-0.101 2.085-0.852 2.378-1.675s0.293-1.528 0.205-1.675c-0.088-0.147-0.323-0.235-0.675-0.41z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            actualizarCarrito();
+        });
+    </script>
+</body>
+</html>
