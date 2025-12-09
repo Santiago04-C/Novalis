@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: bodas-perfectas
+    ports:
+      - "8080:80"
+    volumes:
+      # Hot-reload: monta el directorio actual para ver cambios en tiempo real
+      - .:/usr/share/nginx/html
+    restart: unless-stopped
+    networks:
+      - bodas-network
+
+networks:
+  bodas-network:
+    driver: bridge

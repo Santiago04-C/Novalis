@@ -866,6 +866,10 @@ footer {
 /* Modal Detalle */
 .modal-detalle {
     max-width: 900px;
+    max-height: 90vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
 .detalle-body {
@@ -873,6 +877,8 @@ footer {
     grid-template-columns: 1fr 1fr;
     gap: 2rem;
     padding: 2rem;
+    overflow-y: auto;
+    max-height: calc(90vh - 80px);
 }
 
 .detalle-imagen {
@@ -880,6 +886,7 @@ footer {
     height: 400px;
     border-radius: 12px;
     overflow: hidden;
+    flex-shrink: 0;
 }
 
 .detalle-imagen img {
@@ -891,6 +898,8 @@ footer {
 .detalle-info {
     display: flex;
     flex-direction: column;
+    overflow-y: auto;
+    padding-right: 0.5rem;
 }
 
 .detalle-categoria {
@@ -910,6 +919,8 @@ footer {
     line-height: 1.8;
     margin-bottom: 1.5rem;
     font-size: 1.05rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .detalle-caracteristicas {
@@ -917,6 +928,8 @@ footer {
     padding: 1.5rem;
     border-radius: 10px;
     margin-bottom: 1.5rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .detalle-caracteristicas h4 {
@@ -928,12 +941,15 @@ footer {
 .detalle-caracteristicas ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 .detalle-caracteristicas li {
     color: #2B2A2A;
     padding: 0.5rem 0;
     border-bottom: 1px solid #E8C7BA;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
 }
 
 .detalle-caracteristicas li:last-child {
@@ -1013,10 +1029,16 @@ footer {
     
     .detalle-body {
         grid-template-columns: 1fr;
+        padding: 1.5rem;
+        max-height: calc(90vh - 70px);
     }
     
     .detalle-imagen {
         height: 300px;
+    }
+    
+    .detalle-info {
+        padding-right: 0;
     }
 }
 
@@ -2052,10 +2074,28 @@ footer {
     
     .detalle-body {
         grid-template-columns: 1fr;
+        padding: 1rem;
+        max-height: calc(90vh - 60px);
     }
     
     .detalle-imagen {
         height: 250px;
+    }
+    
+    .detalle-info {
+        padding-right: 0;
+    }
+    
+    .detalle-descripcion {
+        font-size: 0.95rem;
+    }
+    
+    .detalle-caracteristicas {
+        padding: 1rem;
+    }
+    
+    .detalle-precio {
+        font-size: 1.5rem;
     }
     
     /* CTA Section */
