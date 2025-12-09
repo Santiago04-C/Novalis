@@ -602,3 +602,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 
 
+
+// Initialize Vercel Web Analytics
+import { initializeAnalytics } from './analytics.js';
+initializeAnalytics();
