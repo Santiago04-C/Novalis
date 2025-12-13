@@ -1,0 +1,7 @@
+0000000000000000000000000000000000000000 9ad757b0789e6753d7504347a90aac7c2294040d Santiago04-C <santiagocanorueda8@gmail.com> 1765004682 -0500	commit (initial): feat: API REST completa - recuperación TDS
+9ad757b0789e6753d7504347a90aac7c2294040d 0000000000000000000000000000000000000000 Santiago04-C <santiagocanorueda8@gmail.com> 1765004699 -0500	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 9ad757b0789e6753d7504347a90aac7c2294040d Santiago04-C <santiagocanorueda8@gmail.com> 1765004699 -0500	Branch: renamed refs/heads/master to refs/heads/main
+9ad757b0789e6753d7504347a90aac7c2294040d dbe0e24a0c1d4928a6356661bed12cda02d79f65 Santiago04-C <santiagocanorueda8@gmail.com> 1765218402 -0500	commit (merge): Proyecto limpio y listo para entrega - API RESTful completa
+dbe0e24a0c1d4928a6356661bed12cda02d79f65 acdb61efc889d97ad595ae0418fe7beac17332f0 Santiago04-C <santiagocanorueda8@gmail.com> 1765220641 -0500	commit: Limpieza de conflictos de merge
+acdb61efc889d97ad595ae0418fe7beac17332f0 c959395949962cc4daa965e0555690892030d032 Santiago04-C <santiagocanorueda8@gmail.com> 1765235429 -0500	commit: fix: remove all conflict markers
+c959395949962cc4daa965e0555690892030d032 7ddd55751400263b9bfa488490db29b885abd00c Santiago04-C <santiagocanorueda8@gmail.com> 1765236099 -0500	commit: fix: run prisma generate on Vercel build
